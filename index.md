@@ -4,7 +4,7 @@ title: Home
 nav_order: 0
 ---
 ## About this guide
-This guide explains how to implement apps with Applicaster and JWP.
+This guide explains how to implement apps with Applicaster and JWP. Please use the new version located at: 
 
 This playbook complements the following standard documentation:
 - [JW Player platform documentation](https://docs.jwplayer.com) 
