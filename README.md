@@ -1,9 +1,8 @@
-# About this guide
-This guide explains how to implement OTT apps with Applicaster and JW Player.
+# This repository has moved
 
-This guide is accessible at: https://jwplayer.github.io/applicaster-docs/
+The JW Player + Applicaster guide is no longer maintained here.
 
-The guide uses [Just the docs](https://just-the-docs.github.io/just-the-docs) Jekyll theme for Github
+- **Published guide:** https://jw-applicaster-docs-71409c.gitlab.io/
+- **Source repository:** https://gitlab.com/jwpconnatix/streaming-solutions/jw-applicaster-docs
 
-# How to contribute
-See here https://jwplayer.github.io/applicaster-docs/
+The GitHub Pages site at https://jwplayer.github.io/applicaster-docs/ now only redirects to the new location. The previous content remains available in this repository's git history.
